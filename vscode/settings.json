@@ -26,7 +26,11 @@
     "ejs": "html",
     "javascript": "javascriptreact"
   },
-  "workbench.settings.applyToAllProfiles": ["editor", "terminal", "files"],
+  "workbench.settings.applyToAllProfiles": [
+    "editor",
+    "terminal",
+    "files"
+  ],
   "editor.cursorStyle": "underline",
   "editor.cursorBlinking": "smooth",
   "editor.bracketPairColorization.enabled": true,
@@ -38,6 +42,7 @@
   "terminal.integrated.fontSize": 14,
   "terminal.integrated.tabs.defaultIcon": "terminal-linux",
   "terminal.integrated.defaultProfile.windows": "PowerShell 7",
+  "terminal.integrated.tabs.defaultColor": "terminal.ansiYellow",
   "terminal.integrated.profiles.windows": {
     "PowerShell 7": {
       "path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe"
@@ -57,11 +62,11 @@
   "workbench.colorTheme": "Best Themes - Ayu Darkvenom",
   "window.newWindowProfile": "Default",
   "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "vscode.json-language-features"
   },
   "python.analysis.typeCheckingMode": "standard",
   "[markdown]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one"
   },
   "makefile.configureOnOpen": true,
   "[javascriptreact]": {
@@ -125,5 +130,16 @@
   "window.menuBarVisibility": "compact",
   "workbench.activityBar.location": "top",
   "workbench.sideBar.location": "right",
-  "terminal.explorerKind": "external"
+  "terminal.explorerKind": "external",
+  "network.meteredConnection": "off",
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java"
+  },
+  "html.suggest.html5": false,
+  "html.autoClosingTags": false,
+  "html.hover.documentation": false,
+  "html.hover.references": false,
+  "gitlens.graph.details.location": "auto",
+  "powershell.integratedConsole.showOnStartup": false,
+  "telemetry.feedback.enabled": false
 }
