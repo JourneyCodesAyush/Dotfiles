@@ -142,7 +142,7 @@ save_to_clipboard = true
 
 shell = { program = "C:\\Program Files\\PowerShell\\7\\pwsh.exe", args = [
     "-NoLogo",
-    "-NoProfile",
+    # "-NoProfile",
 ] }
 
 osc52 = "OnlyCopy"
