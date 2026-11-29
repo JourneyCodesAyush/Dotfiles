@@ -31,15 +31,12 @@ opt.completeopt = "menuone,noinsert,noselect"
 -- opt.cursorline = true
 -- disable search count wrap and startup messages
 -- opt.shortmess = "sI"
-opt.shortmess:append { s = true, I = true }
+opt.shortmess:append({ s = true, I = true })
 
 -- height of the pop up menu
 opt.pumheight = 15
 opt.showtabline = 2 -- always display tabline(line at top of neovim window that shows all the tabs)
 opt.title = true -- set terminal title to the filename and path
-
-
-
 
 ------------------------------------------------------------------------------------------
 -- TABS AND INDENTATION --
@@ -72,27 +69,28 @@ opt.hlsearch = false
 ----------------------------------------------------------------------------------------------
 
 -- BEHAVIOUR
-opt.hidden = true                           -- Keep buffers hidden when abandoned
-opt.errorbells = false                      -- Disable error bells
-opt.swapfile = false                        -- Disable swap file creation
-opt.backup = false                           -- Disable backup file creation
+opt.hidden = true -- Keep buffers hidden when abandoned
+opt.errorbells = false -- Disable error bells
+opt.swapfile = false -- Disable swap file creation
+opt.backup = false -- Disable backup file creation
 opt.undodir = vim.fn.expand("~/.nvim/undodir") -- Set the directory for persistent undo files
-opt.undofile = true                         -- Enable persistent undo
+opt.undofile = true -- Enable persistent undo
 -- opt.backspace = "indent,eol,start"       -- Allow backspacing over autoindent, line breaks, and at the start of insert mode explicitly and not in other cases
-opt.backspace = "nostop"                    -- Allow backspacing over anything inserted (just ike vscode)
-opt.splitright = true                       -- Open new splits to the right
-opt.splitbelow = true                       -- Open new splits below
-opt.autochdir = false                       -- Do not change the current working directory to that of the file being edited
-opt.iskeyword:append("-")                   -- Include hyphen as a keyword character
-opt.mouse:append("a")                       -- Enable mouse support in all modes
-opt.clipboard = "unnamedplus"               -- Use system clipboard for copy-pasting
-opt.modifiable = true                       -- Allow modification of the buffer
+opt.backspace = "nostop" -- Allow backspacing over anything inserted (just ike vscode)
+opt.splitright = true -- Open new splits to the right
+opt.splitbelow = true -- Open new splits below
+opt.autochdir = false -- Do not change the current working directory to that of the file being edited
+opt.iskeyword:append("-") -- Include hyphen as a keyword character
+opt.mouse:append("a") -- Enable mouse support in all modes
+opt.clipboard = "unnamedplus" -- Use system clipboard for copy-pasting
+opt.modifiable = true -- Allow modification of the buffer
 -- Set the GUI cursor shapes and blinking behavior
-opt.guicursor = "n-v-c:block,i-ci-ve:block,r-cr:hor20,o:hor50,a:blinkwait700-blinkoff400-blinkon250-Cursor/lCursor,sm:block-blinkwait175-blinkoff150-blinkon175"
-opt.encoding = "UTF-8"                      -- Set the character encoding to UTF-8
-opt.fileencoding = "UTF-8"                   -- Set the file encoding to UTF-8
+opt.guicursor =
+  "n-v-c:block,i-ci-ve:block,r-cr:hor20,o:hor50,a:blinkwait700-blinkoff400-blinkon250-Cursor/lCursor,sm:block-blinkwait175-blinkoff150-blinkon175"
+opt.encoding = "UTF-8" -- Set the character encoding to UTF-8
+opt.fileencoding = "UTF-8" -- Set the file encoding to UTF-8
 -- go to previous/next line with h,l,left arrow and right arrow when cursor reaches end/beginning of line
-opt.whichwrap:append "<>[]hl"
+opt.whichwrap:append("<>[]hl")
 -- specify the character used to fill end of buffer (default is ~)
 opt.fillchars = { eob = " " }
 -- time to wait for a mapped sequence to complete (in milliseconds, default=1000) ,shorten key timeout length a little bit for which-key
@@ -109,8 +107,6 @@ opt.preserveindent = true -- preserve indent structure as much as possible
 
 opt.conceallevel = 0 -- so that `` is visible in markdown files
 
-
-
 ----------------------------------------------------------------------------------------------
 -- interval for writing swap file to disk, also used by gitsigns
 -- opt.updatetime = 250
@@ -122,12 +118,8 @@ opt.conceallevel = 0 -- so that `` is visible in markdown files
 -- see help as mentioned above to set it up for other modes also
 opt.virtualedit = "block"
 
-
-
-
 -- `:h 'inccommand'` helpful for :%s/word/newWordtobereplacedwith
 opt.inccommand = "split"
-
 
 -----------------------------------------------------------------------------------------------
 -- TERMINAL (on Windows)
