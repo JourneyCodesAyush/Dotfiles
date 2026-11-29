@@ -72,3 +72,17 @@ New-Item -ItemType SymbolicLink `
     -Path $profileTarget `
     -Target $profileSource `
     -Force | Out-Null
+
+# Starship
+
+$starshipSource = "$repo\starship\starship.toml"
+$starshipTarget = "$env:USERPROFILE\.config\starship.toml"
+
+New-Item -ItemType Directory `
+    -Path "$env:USERPROFILE\.config" `
+    -Force | Out-Null
+
+New-Item -ItemType SymbolicLink `
+    -Path $starshipTarget `
+    -Target $starshipSource `
+    -Force

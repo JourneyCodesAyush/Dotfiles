@@ -1,0 +1,62 @@
+"$schema" = "https://starship.rs/config-schema.json"
+
+add_newline = false
+scan_timeout = 100
+command_timeout = 1000
+
+format = """
+[╭─](bold #78a9ff)$username$hostname$directory$git_branch$git_status$fill$cmd_duration
+[╰─](bold #78a9ff)$character"""
+
+[fill]
+symbol = " "
+
+[username]
+show_always = false
+style_user = "bold #be95ff"
+style_root = "bold #ee5396"
+format = "[$user]($style)@"
+
+[hostname]
+ssh_only = true
+style = "bold #be95ff"
+format = "[$hostname]($style) "
+
+[directory]
+style = "bold #78a9ff"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncate_to_repo = false
+read_only = " 󰌾"
+
+[git_branch]
+symbol = " "
+style = "bold #be95ff"
+format = "[$symbol$branch ]($style)"
+
+[git_status]
+style = "bold #ee5396"
+format = '([$all_status$ahead_behind ]($style))'
+conflicted = "="
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+untracked = "?"
+modified = "!"
+staged = "+"
+deleted = "✘"
+
+[character]
+success_symbol = "[❯](bold #25be6a)"
+error_symbol = "[❯](bold #ee5396)"
+vimcmd_symbol = "[❮](bold #08bdba)"
+
+[cmd_duration]
+min_time = 1000
+format = "[ $duration ](bold #08bdba)"
+
+[time]
+disabled = true
+
+[package]
+disabled = true
