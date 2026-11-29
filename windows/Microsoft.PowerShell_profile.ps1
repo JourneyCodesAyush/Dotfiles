@@ -1,6 +1,9 @@
 # Oh My Posh
 # oh-my-posh init pwsh --config "$env:USERPROFILE\.poshthemes\bubbles.omp.json" | Invoke-Expression
 
+# Starship
+Invoke-Expression (&starship init powershell)
+
 # Zoxide
 Invoke-Expression (& { zoxide init powershell | Out-String })
 
