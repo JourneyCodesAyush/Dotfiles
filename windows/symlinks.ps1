@@ -86,3 +86,13 @@ New-Item -ItemType SymbolicLink `
     -Path $starshipTarget `
     -Target $starshipSource `
     -Force
+
+# Psmux
+
+$psmuxSource = "$repo\psmux\.psmux.conf"
+$psmuxTarget = "$env:USERPROFILE\.psmux.conf"
+
+New-Item -ItemType SymbolicLink `
+    -Path $psmuxTarget `
+    -Target $psmuxSource `
+    -Force | Out-Null
