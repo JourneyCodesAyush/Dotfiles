@@ -141,5 +141,6 @@
   "html.hover.references": false,
   "gitlens.graph.details.location": "auto",
   "powershell.integratedConsole.showOnStartup": false,
-  "telemetry.feedback.enabled": false
+  "telemetry.feedback.enabled": false,
+  "editor.textMateWebAssembly": true
 }
