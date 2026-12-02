@@ -1,5 +1,6 @@
 -- bootstrap lazy.nvim, LazyVim and your plugins
 require("config.lazy")
+require("config.transparency")
 vim.opt.mouse = ""
 
 vim.opt.termguicolors = true
