@@ -4,28 +4,73 @@
     {
       "Packages": [
         {
-          "PackageIdentifier": "7zip.7zip"
+          "PackageIdentifier": "Microsoft.WindowsTerminal"
         },
         {
-          "PackageIdentifier": "Alacritty.Alacritty"
+          "PackageIdentifier": "Microsoft.WSL"
         },
         {
-          "PackageIdentifier": "ajeetdsouza.zoxide"
+          "PackageIdentifier": "Neovim.Neovim"
         },
         {
-          "PackageIdentifier": "Brave.Brave"
+          "PackageIdentifier": "Microsoft.VisualStudioCode"
         },
         {
-          "PackageIdentifier": "DEVCOM.JetBrainsMonoNerdFont"
+          "PackageIdentifier": "Google.Chrome"
         },
         {
-          "PackageIdentifier": "Git.Git"
+          "PackageIdentifier": "Google.AntigravityIDE"
         },
         {
           "PackageIdentifier": "GitHub.GitHubDesktop"
         },
         {
-          "PackageIdentifier": "Google.Chrome"
+          "PackageIdentifier": "DBeaver.DBeaver.Community"
+        },
+        {
+          "PackageIdentifier": "sharkdp.bat"
+        },
+        {
+          "PackageIdentifier": "eza-community.eza"
+        },
+        {
+          "PackageIdentifier": "sharkdp.fd"
+        },
+        {
+          "PackageIdentifier": "junegunn.fzf"
+        },
+        {
+          "PackageIdentifier": "BurntSushi.ripgrep.MSVC"
+        },
+        {
+          "PackageIdentifier": "ajeetdsouza.zoxide"
+        },
+        {
+          "PackageIdentifier": "jqlang.jq"
+        },
+        {
+          "PackageIdentifier": "bootandy.dust"
+        },
+        {
+          "PackageIdentifier": "dalance.procs"
+        },
+        {
+          "PackageIdentifier": "XAMPPRocky.Tokei"
+        },
+        {
+          "PackageIdentifier": "Orange-OpenSource.Hurl"
+        },
+        {
+          "PackageIdentifier": "hpjansson.Chafa"
+        },
+        {
+          "PackageIdentifier": "DEVCOM.Lua"
+        },
+        {
+          "PackageIdentifier": "sxyazi.yazi"
+        },
+        {
+          "PackageIdentifier": "7zip.7zip"
         },
         {
           "PackageIdentifier": "Gyan.FFmpeg"
@@ -34,45 +79,24 @@
           "PackageIdentifier": "ImageMagick.ImageMagick"
         },
         {
-          "PackageIdentifier": "JanDeDobbeleer.OhMyPosh"
-        },
-        {
-          "PackageIdentifier": "jqlang.jq"
-        },
-        {
-          "PackageIdentifier": "Kitware.CMake"
-        },
-        {
-          "PackageIdentifier": "Microsoft.PowerShell"
-        },
-        {
-          "PackageIdentifier": "Microsoft.VisualStudioCode"
-        },
-        {
-          "PackageIdentifier": "Neovim.Neovim"
-        },
-        {
           "PackageIdentifier": "oschwartz10612.Poppler"
         },
         {
-          "PackageIdentifier": "PostgreSQL.PostgreSQL.18"
-        },
-        {
-          "PackageIdentifier": "Python.Python.3.14"
-        },
-        {
-          "PackageIdentifier": "sxyazi.yazi"
+          "PackageIdentifier": "Brave.Brave"
         },
         {
           "PackageIdentifier": "VideoLAN.VLC"
         },
         {
-          "PackageIdentifier": "GoLang.Go"
-        },
-        {
-          "PackageIdentifier": "eza-community.eza"
+          "PackageIdentifier": "OBSProject.OBSStudio"
         }
-      ]
+      ],
+      "SourceDetails": {
+        "Argument": "https://cdn.winget.microsoft.com/cache",
+        "Identifier": "Microsoft.Winget.Source_8wekyb3d8bbwe",
+        "Name": "winget",
+        "Type": "Microsoft.PreIndexed.Package"
+      }
     }
   ]
 }
